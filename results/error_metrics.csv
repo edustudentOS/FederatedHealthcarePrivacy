@@ -1,0 +1,2 @@
+threshold,accuracy,precision,recall,f1_score,false_positive_rate,false_negative_rate
+0.5,0.6687906544537369,0.18323809523809523,0.578125,0.27827596181660397,0.3199522459334428,0.421875
