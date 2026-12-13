@@ -5,3 +5,4 @@ matplotlib
 streamlit
 flwr==1.42.0
 plotly
+requests

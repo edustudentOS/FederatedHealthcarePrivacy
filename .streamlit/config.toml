@@ -1,0 +1,26 @@
+[theme]
+base = "light"
+primaryColor = "#2365e8"
+backgroundColor = "#f3f6fc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#14213d"
+font = "sans serif"
+baseRadius = "large"
+buttonRadius = "large"
+borderColor = "#dce5f4"
+blueColor = "#2365e8"
+greenColor = "#16865f"
+violetColor = "#8a63d2"
+showWidgetBorder = true
+showSidebarBorder = true
+chartCategoricalColors = ["#2365e8", "#1ab3b0", "#8a63d2", "#f59e0b", "#64748b"]
+
+[theme.sidebar]
+backgroundColor = "#102849"
+textColor = "#f3f7ff"
+secondaryBackgroundColor = "#1b3b63"
+primaryColor = "#48b9d0"
+linkColor = "#8ccfff"
+
+[client]
+toolbarMode = "minimal"
